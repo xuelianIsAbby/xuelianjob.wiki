@@ -1,0 +1,1 @@
+> select * from ac_cif_db.orgparty
